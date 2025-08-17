@@ -1,0 +1,12 @@
+streamlit
+faiss-cpu
+langchain
+langchain-community
+huggingface-hub
+sentence-transformers
+yt-dlp
+python-dotenv
+
+langchain-huggingface
+huggingface-hub
+faiss-cpu
